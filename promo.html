@@ -17,44 +17,47 @@
 
 <body class="bg-[#3B5249] text-[#F9F5F0] font-['DM_Sans'] antialiased">
 
-  <!-- NAVBAR -->
-  <nav class="sticky top-0 z-50 w-full bg-[#3B5249]/95 backdrop-blur-md border-b border-[#F9F5F0]/15 px-6 md:px-16 py-4">
-    <div class="w-full max-w-7xl mx-auto flex items-center justify-between gap-6">
-
-      <!-- LOGO -->
-      <a href="index.html" class="flex items-center gap-3 shrink-0">
-        <img src="image/logo.jpeg" alt="Logo Sagama Rasa" class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80">
+  <!-- ================= NAVBAR ================= -->
+  <nav class="sticky top-0 z-50 bg-[#3B5249]/95 backdrop-blur-md border-b border-[#F9F5F0]/15 px-6 md:px-16 py-4 shadow-sm">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      
+      <!-- LOGO & BRAND -->
+      <a href="index.html" class="flex items-center gap-3.5 group">
+        <img 
+          src="image/logo.jpeg" 
+          alt="Logo Sagama Rasa" 
+          class="w-11 h-11 object-cover rounded-full border-2 border-[#F9F5F0]/80 shadow-sm group-hover:scale-105 transition-transform"
+        >
         <div class="leading-tight">
-          <span class="block text-xl md:text-2xl font-bold text-[#F2994A]">
-            Sagama <span class="text-[#F9F5F0]">Rasa</span>
-          </span>
-          <span class="block text-[10px] tracking-widest uppercase text-[#C9D6D0]">
+          <h1 class="text-xl md:text-2xl font-bold tracking-tight text-[#F2994A]">
+            Sagama <span class="text-[#F9F5F0]">RASA</span>
+          </h1>
+          <p class="text-[10px] tracking-widest uppercase text-[#C9D6D0] hidden sm:block">
             Authentic Taste
-          </span>
+          </p>
         </div>
       </a>
 
-      <!-- MENU 5 HALAMAN -->
-      <div class="hidden lg:flex items-center gap-7 text-sm font-medium text-[#F9F5F0]/90 whitespace-nowrap">
+      <!-- MENU 5 HALAMAN (DESKTOP) -->
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium">
         <a href="index.html" class="hover:text-[#F2994A] transition">Beranda</a>
-        <a href="produk.html" class="hover:text-[#F2994A] transition">Daftar Menu</a>
-        <a href="galery.html" class="hover:text-[#F2994A] transition">Galeri &amp; Suasana</a>
-        <a href="promo.html" class="text-[#F2994A] font-semibold border-b-2 border-[#D97736] pb-1">Promo &amp; Cerita Rasa</a>
+        <a href="produk.html" class="text-[#eee5d9] font-bold border-b-2 border-[#D97736] pb-1 transition">Daftar Menu</a>
+        <a href="galery.html" class="hover:text-[#F2994A] transition">Galeri & Suasana</a>
+        <a href="promo.html" class="hover:text-[#F2994A] transition">Promo & Cerita Rasa</a>
         <a href="tentang.html" class="hover:text-[#F2994A] transition">Tentang Kami</a>
       </div>
 
-      <!-- TOMBOL KANAN -->
-      <div class="flex items-center gap-3 shrink-0">
+      <!-- TOMBOL CEPAT RESERVASI & HAMBURGER MOBILE -->
+      <div class="flex items-center gap-3">
         <a href="https://wa.me/6282125689589?text=Halo%20Sagama%20Rasa,%20saya%20ingin%20bertanya%20informasi%20dan%20reservasi"
               target="_blank"
-          class="bg-[#D97736] hover:bg-[#c26528] text-white px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap transition">
+          class="bg-[#D97736] hover:bg-[#F2994A] text-white px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition shadow-sm">
           Hubungi Reservasi
         </a>
-        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg border border-[#F9F5F0]/25 text-[#F9F5F0]" aria-label="Buka Menu">
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg border border-[#F9F5F0]/25 text-[#F9F5F0] hover:bg-[#F9F5F0]/10 transition" aria-label="Buka Menu">
           ☰
         </button>
       </div>
-
     </div>
 
     <!-- DROPDOWN MENU MOBILE -->
